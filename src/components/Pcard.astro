@@ -1,0 +1,13 @@
+---
+const { product } = Astro.props;
+---
+
+
+
+
+<article>
+    <h2>{product.productdisplayname}</h2>
+    <img src={"https://kea-alt-del.dk/t7/images/webp/640/${product.id}.webp"} alt="product image" />
+    <h2>{product.productdisplayname}</h2>
+    <h3>{product.price} DKK</h3>
+</article>

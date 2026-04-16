@@ -1,0 +1,19 @@
+---
+import Pcard from '../components/Pcard.astro';
+import Layout from '../layouts/Layout.astro';
+const endpoint = "https://kea-alt-del.dk/t7/api/products?limit=50";
+const data = await fetch(endpoint).then((response) => response.json());
+
+---
+
+<Layout>
+	<a href="/">Home</a>
+	<a href="/about">About</a>
+	<a href="/products">Products</a>
+	<h1>Hej verden! Her er mine produkter</h1>
+    <section>
+        {data.map((product) => <Pcard {product} />)}
+    </section>
+</Layout>
+
+
